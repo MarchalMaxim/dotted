@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The page's prefers-color-scheme follows whether this theme is a light one. -->
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/canary</item>
+        <item name="android:colorAccent">#FFD84A</item>
+    </style>
+</resources>

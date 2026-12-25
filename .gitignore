@@ -1,0 +1,9 @@
+node_modules
+dist
+dist-*
+*.log
+android/build
+android/*.apk
+*.keystore
+test/fixtures/downloaded
+test/output

@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+// The web app, built beforehand with `npm run build` in the folder above.
+def web = file(providers.gradleProperty('web').getOrElse("$rootDir/../dist"))
+def webAssets = layout.buildDirectory.dir('web-assets')
+
+def copyWeb = tasks.register('copyWeb', Sync) {
+    from(web) { exclude '**/*.map' }
+    into webAssets.map { it.dir('www') }
+    doFirst {
+        if (!new File(web, 'index.html').isFile()) {
+            throw new GradleException("No web app in $web. Run `npm run build` first.")
+        }
+    }
+}
+
+android {
+    namespace = 'app.dotted'
+    compileSdk = 35
+
+    defaultConfig {
+        applicationId = 'app.dotted'
+        // build.sh reads these four as well.
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = '0.1.0'
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_11
+        targetCompatibility = JavaVersion.VERSION_11
+    }
+
+    sourceSets.main.assets.srcDir webAssets.get().asFile
+}
+
+tasks.named('preBuild') { dependsOn copyWeb }

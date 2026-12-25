@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- For themed icons, where only the shape counts: the sheet becomes an outline. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M41,29.5h26a4.5,4.5 0 0 1 4.5,4.5v40a4.5,4.5 0 0 1 -4.5,4.5h-26a4.5,4.5 0 0 1 -4.5,-4.5v-40a4.5,4.5 0 0 1 4.5,-4.5z"
+        android:strokeColor="#000000"
+        android:strokeWidth="3.5" />
+    <path
+        android:pathData="M44,68.5h0.01M50.67,68.5h0.01M57.33,68.5h0.01M64,68.5h0.01"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeWidth="3" />
+    <path
+        android:pathData="M46,50l6.5,7l11,-15"
+        android:strokeColor="#000000"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5" />
+</vector>
